@@ -1,4 +1,6 @@
 #Lets start by defining the board as a list of lists!
+# v0.1
+
 board = [
     [" ", " ", " "],
     [" ", " ", " "],
